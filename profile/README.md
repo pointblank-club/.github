@@ -21,10 +21,19 @@ Building practical open source alternatives through collaborative innovation. Sp
 </p>
 <div align="center">
   
-[<kbd><br><b> ⭐ Star and Explore Projects ➜ </b><br></kbd>](https://github.com/pointblank-club) [<kbd><br><b> 👥 Join our Community ➜ </b><br></kbd>](https://discord.gg/wxxCA2J5EV)
+[<kbd><br><b> ⭐ Star and Explore Projects ➜ </b><br></kbd>](https://github.com/pointblank-club) [<kbd><br><b> 👥 Join our Community ➜ </b><br></kbd>](https://discord.gg/wxxCA2J5EV) [<kbd><br><b> ❄️ Winter of Code ➜ </b><br></kbd>](https://pointblank.club/woc)
 
 </div>
 <br>
+
+## ❄️ Point Blank Winter of Code
+
+We are organising **[Point Blank Winter of Code (PBWoC)](https://pointblank.club/woc)**, a winter of code where maintainers matter as much as contributors.
+
+A small number of open source projects, their maintainers and people who genuinely want to work on them. Contributors work on a project first, then its maintainer chooses who to mentor. No leaderboards and no points for opening pull requests.
+
+- **Maintain an open source project?** [Register it](https://pointblank.club/woc/register) by 10 December 2026. It is open to projects from anywhere in the world.
+- **Want to contribute?** Selected projects are announced on 14 December 2026. [Leave your email](https://pointblank.club/woc/contribute) and we will tell you when it opens.
 
 ## 🚀 What We Do
 
@@ -47,6 +56,7 @@ Whether you're interested in security research, building compilers, creating dev
 
 - **New to Open Source?** Check out our [good first issues](https://github.com/search?q=org%3Apointblank-club+label%3A%22good+first+issue%22&type=issues)
 - **Want to Contribute?** Read our [Contributing Guidelines](https://github.com/pointblank-club/.github/blob/main/CONTRIBUTING.md)
+- **Maintain a Project?** Bring it to [Point Blank Winter of Code](https://pointblank.club/woc)
 - **Interested in GSoC?** Visit our [GSoC 2026 Ideas](https://github.com/pointblank-club/.github/blob/main/GSOC-2026-IDEAS.md)
 
 ## 📊 GitHub Stats
